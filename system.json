@@ -51,8 +51,8 @@
   "packs":[],
   "packFolders": [],
   "socket": true,
-  "manifest": "https://github.com/vonkow/swords-wizardry/releases/download/v4.4.2/system.json",
-  "download": "https://github.com/vonkow/swords-wizardry/releases/download/v4.4.2/swords-wizardry.zip",
+  "manifest": "https://github.com/bagfullofdice/swords-wizardry/releases/latest/download/system.json",
+  "download": "https://github.com/bagfullofdice/swords-wizardry/releases/download/v4.5.0/swords-wizardry.zip",
   "relationships": {
     "recommends": [
       {
