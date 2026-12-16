@@ -1,6 +1,6 @@
 {
-  "name": "swords-wizardry",
-  "version": "4.4.2",
+  "name": "swords-wizardry-wilderlands",
+  "version": "4.5.0",
   "description": "CSS compiler for the Swords and Wizardry system",
   "scripts": {
     "build": "sass module/scss/swords-wizardry.scss css/swords-wizardry.css --style=expanded --no-source-map",
